@@ -1,0 +1,626 @@
+OBJECTID,MaintCntyCode,RouteClass,RouteNumber,RouteQualifier,RouteInventory,Direction,SpeedLimit,RouteId,BeginMp,EndMp,Shape.STLength()
+1,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",0.679306,0.839568,836.457622949157
+5,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",6.305967,6.460117,814.810125567894
+10,Alamance,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040001",0,16.012977,84492.4429166526
+11,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",0.58463,0.679306,495.156784179167
+12,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",0.839568,0.937435,514.675156757156
+13,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",2.208016,3.775139,8262.73965035513
+14,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",4.852171,5.74376,4670.21424645739
+15,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",7.162342,13.78665,34887.3148895211
+16,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040001",14.314222,15.462263,6063.94095713044
+17,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",0,0.58463,3067.53424634649
+18,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",0.937435,2.208016,6695.19733419431
+19,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",3.775139,4.852171,5698.64132333445
+20,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",5.74376,6.305967,2970.11279392162
+21,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",6.460117,7.162342,3695.55843914471
+22,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",13.78665,14.314222,2776.40650681818
+23,Alamance,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040001",15.462263,16.039113,3045.61369856928
+5529,Brunswick,Interstate,"140",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600140010",0,0.004166,21.9958331397926
+5918,Brunswick,Interstate,"140",Normal Route,Inventory,Eastbound,70,"10000140010",0,10.383635,54823.2053216936
+5919,Brunswick,Interstate,"140",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600140010",0.004166,2.652432,13982.6495311572
+5920,Brunswick,Interstate,"140",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600140010",8.235468,8.574143,1788.12160241828
+5921,Brunswick,Interstate,"140",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600140010",2.652432,8.235468,29477.0902601566
+5922,Brunswick,Interstate,"140",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600140010",8.574143,10.396173,9619.86950837624
+6856,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040011",23.943411,24.304416,1904.94423262312
+6857,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040011",23.452665,23.943411,2589.5596969252
+7015,Buncombe,Interstate,"240",Normal Route,Inventory,Eastbound,35,"10000240011",0,0.273104,1441.39191691905
+7016,Buncombe,Interstate,"240",Normal Route,Inventory,Eastbound,35,"10000240011",0.777836,3.625,15065.9760939431
+7017,Buncombe,Interstate,"240",Normal Route,Inventory,Eastbound,35,"10000240011",5.124,9.061489,20691.5451436126
+7018,Buncombe,Interstate,"240",Normal Route,Inventory,Eastbound,50,"10000240011",3.625,5.124,7957.06550912986
+7019,Buncombe,Interstate,"240",Normal Route,Inventory,Eastbound,55,"10000240011",0.273104,0.777836,2662.62446479606
+7020,Buncombe,Interstate,"240",Normal Route,Inventory,Eastbound,55,"10000240011",9.061489,9.543025,2526.11453013974
+7021,Buncombe,Interstate,"240",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600240011",0.16781,8.634142,44613.2288008427
+7022,Buncombe,Interstate,"240",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600240011",9.146025,9.498809,1862.96672650004
+7023,Buncombe,Interstate,"240",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600240011",0,0.16781,888.308743973187
+7024,Buncombe,Interstate,"240",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600240011",8.634142,9.146025,2700.72083330537
+7025,Buncombe,Interstate,"26",Normal Route,Inventory,Eastbound,35,"10000026011",18.744,18.95,1085.07322423206
+7026,Buncombe,Interstate,"26",Normal Route,Inventory,Eastbound,55,"10000026011",0,0.567,2990.70714732673
+7027,Buncombe,Interstate,"26",Normal Route,Inventory,Eastbound,55,"10000026011",29.129,29.167237,201.793106768219
+7028,Buncombe,Interstate,"26",Normal Route,Inventory,Eastbound,60,"10000026011",18.95,28.244237,49063.1429262786
+7029,Buncombe,Interstate,"26",Normal Route,Inventory,Eastbound,60,"10000026011",28.574237,29.129,2924.77680585802
+7030,Buncombe,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600026011",8.663207,10.351263,8896.87221936732
+7031,Buncombe,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026011",0,0.548,2897.12421748251
+7032,Buncombe,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026011",0.903,8.663207,40954.1540902874
+7033,Buncombe,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026011",28.429263,28.488,308.086722515416
+7034,Buncombe,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,65,"10600026011",28.488,29.008746,2717.92917469126
+7035,Buncombe,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040011",29.482,30.203471,3803.04689240985
+7036,Buncombe,Interstate,"40",Normal Route,Inventory,Eastbound,60,"10000040011",0,19.062,100504.638141345
+7037,Buncombe,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040011",19.062,29.482,54787.9398685894
+7038,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040011",1.892523,5.399178,18410.6202708922
+7039,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040011",15.349134,17.267877,10108.0937357827
+7040,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040011",19.889143,20.101966,1123.23558566416
+7041,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040011",20.284906,23.452665,16739.4473617689
+7042,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040011",0,1.892523,10001.5406252698
+7043,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040011",5.399178,15.349134,52317.0112385286
+7044,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040011",17.267877,19.889143,13830.4264133949
+7045,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040011",20.101966,20.284906,964.69261615359
+7046,Buncombe,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040011",24.304416,30.167853,30900.2211537119
+9083,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",6.406394,6.89007,2551.9391410422
+9084,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",14.956107,15.027474,377.087699629673
+9272,Burke,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040012",26.63,26.63056,2.96003254852177
+9273,Burke,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040012",6.143,26.63,108149.275472418
+9274,Burke,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040012",0,6.143,32433.1513348182
+9275,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",5.913786,6.406394,2599.30885642062
+9276,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",6.89007,7.641877,3973.06330100278
+9277,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",14.161192,14.676815,2721.91398538852
+9278,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",14.90325,14.956107,278.983639402378
+9279,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",15.027474,15.200504,914.20551576232
+9280,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",15.463857,16.878983,7470.86247265842
+9281,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040012",19.538078,19.956624,2206.70362597608
+9282,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",0,5.913786,31213.3660167142
+9283,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",7.641877,14.161192,34414.8620803559
+9284,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",14.676815,14.90325,1194.8939227228
+9285,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",15.200504,15.463857,1390.12322425556
+9286,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",16.878983,19.538078,14029.9397113756
+9287,Burke,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040012",19.956624,26.654556,35360.42149967
+10478,Cabarrus,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085013",14.105,14.10696,10.3758761135426
+10633,Cabarrus,Interstate,"85",Normal Route,Inventory,Northbound,45,"10000085013",13.089,14.105,5362.59095970765
+10634,Cabarrus,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085013",0,11.085,58510.9658588127
+10635,Cabarrus,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085013",11.085,13.089,10579.1997081782
+10636,Cabarrus,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085013",0.386902,1.879175,7875.41287517928
+10637,Cabarrus,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085013",2.04811,13.890391,62492.3879532061
+10638,Cabarrus,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085013",0,0.386902,2041.94707489711
+10639,Cabarrus,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085013",1.879175,2.04811,890.719116673899
+10640,Cabarrus,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085013",13.890391,14.099898,1106.69978728202
+14271,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",17.292395,17.393748,535.284903498486
+14272,Catawba,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040018",19.734,19.734193,1.01904451397964
+14542,Catawba,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040018",0,19.734,104155.484076326
+14543,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",3.971726,4.324104,1860.76924924278
+14544,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",4.702218,4.909165,1093.15304361618
+14545,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",6.306754,7.148293,4439.29704496064
+14546,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",8.218697,11.396375,16765.3171594969
+14547,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",12.396542,15.638645,17108.4800612229
+14548,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",15.890984,17.292395,7399.43813453887
+14549,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040018",17.393748,18.984614,8422.43024445062
+14550,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",0,3.971726,20957.4202282806
+14551,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",4.324104,4.702218,1997.05352580131
+14552,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",4.909165,6.306754,7377.8598636779
+14553,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",7.148293,8.218697,5652.35197203013
+14554,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",11.396375,12.396542,5276.55297657911
+14555,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",15.638645,15.890984,1331.48694013012
+14556,Catawba,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040018",18.984614,19.702991,3789.18370013558
+19121,Cleveland,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085023",8.227953,8.244725,88.5476634468693
+19283,Cleveland,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085023",0,8.207781,43326.5224379573
+19284,Cleveland,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085023",0,2.458256,12967.0414646077
+19285,Cleveland,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085023",7.957879,8.227953,1425.85126088576
+19286,Cleveland,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085023",2.458256,7.957879,29022.0171981365
+22876,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",9.639653,9.666768,143.060761730558
+22881,Cumberland,Interstate,"95",Normal Route,Inventory,Northbound,55,"10000095026",30.342,30.342197,1.03982183741639
+22990,Cumberland,Interstate,"295",Normal Route,Inventory,Northbound,35,"10000295026",0,0.044,231.961060431301
+22991,Cumberland,Interstate,"295",Normal Route,Inventory,Northbound,65,"10000295026",0.044,22.48259,118443.264207336
+22992,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",0,1.267563,6688.32275571142
+22993,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",6.973425,6.994823,112.974177177208
+22994,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",8.202448,8.846861,3399.27998610746
+22995,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",9.864809,11.236525,7238.38557942873
+22996,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",11.768228,11.958943,1006.27709667394
+22997,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400295026",12.247586,22.512546,54163.5182399304
+22998,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400295026",1.267563,6.973425,30120.4050087614
+22999,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400295026",6.994823,8.202448,6372.18436633274
+23000,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400295026",8.846861,9.639653,4182.24202373564
+23001,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400295026",9.666768,9.864809,1045.47296918953
+23002,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400295026",11.236525,11.768228,2805.44512497606
+23003,Cumberland,Interstate,"295",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400295026",11.958943,12.247586,1523.78563247768
+23004,Cumberland,Interstate,"95",Normal Route,Inventory,Northbound,65,"10000095026",0,1.593,8404.94602973044
+23005,Cumberland,Interstate,"95",Normal Route,Inventory,Northbound,65,"10000095026",16.325,30.342,73998.3753778865
+23006,Cumberland,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095026",1.593,16.325,77769.783192348
+23007,Cumberland,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095026",10.855515,15.936998,26837.7683802854
+23008,Cumberland,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095026",19.736707,20.460158,3821.90042531231
+23009,Cumberland,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095026",0,10.855515,57313.9339817122
+23010,Cumberland,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095026",15.936998,19.736707,20062.1152277462
+23011,Cumberland,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095026",20.460158,30.327143,52087.4838522647
+23012,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,35,"19000095026",9.147,9.896,3952.72346851806
+23013,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,35,"19000095026",15.071,15.128034,298.300575795561
+23014,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,45,"19000095026",6.171,7.035,4546.54167757835
+23015,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,45,"19000095026",9.896,10.896,5277.15001519764
+23016,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,55,"19000095026",0,6.171,32605.9224476525
+23017,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,55,"19000095026",7.035,9.147,11157.6650620725
+23018,Cumberland,Interstate,"95",Business Route,Inventory,Northbound,60,"19000095026",10.896,15.071,22060.030248337
+23019,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,35,"19400095026",0,2.249136,11883.8510493665
+23020,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,35,"19400095026",3.780833,5.582282,9504.09037062289
+23021,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,35,"19400095026",5.582282,7.28126,8975.39595713808
+23022,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,35,"19400095026",8.365111,9.205299,4397.5487952844
+23023,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,55,"19400095026",2.249136,3.780833,8087.10821134382
+23024,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,55,"19400095026",7.28126,8.365111,5763.65004024591
+23025,Cumberland,Interstate,"95",Business Route,Non-Inventory (Southbound),Southbound,55,"19400095026",9.205299,15.727286,34394.9187889267
+26184,Davidson,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400285029",0,0.311012,1642.00362291423
+26391,Davidson,Interstate,"285",Normal Route,Inventory,Northbound,55,"10000285029",18.272803,18.562282,1528.25879487964
+26392,Davidson,Interstate,"85",Normal Route,Inventory,Northbound,55,"10000085029",22.45,22.450324,1.71058155736112
+26519,Davidson,Interstate,"285",Normal Route,Inventory,Northbound,35,"10000285029",0.307173,2.699147,12621.6720594371
+26520,Davidson,Interstate,"285",Normal Route,Inventory,Northbound,35,"10000285029",15.768301,18.272803,13222.1942318755
+26521,Davidson,Interstate,"285",Normal Route,Inventory,Northbound,55,"10000285029",0,0.307173,1617.14017029229
+26522,Davidson,Interstate,"285",Normal Route,Inventory,Northbound,55,"10000285029",2.699147,15.768301,68969.7325479612
+26523,Davidson,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400285029",0.311012,2.795731,13117.8047172065
+26524,Davidson,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400285029",15.852332,18.181122,12293.3887356606
+26525,Davidson,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400285029",2.795731,15.852332,68909.9855708635
+26526,Davidson,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400285029",18.181122,18.344934,864.779085999317
+26527,Davidson,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085029",0,22.45,118486.323544853
+26528,Davidson,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085029",0.465013,3.272754,14816.3848224449
+26529,Davidson,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085029",12.200928,17.471697,27813.2966346011
+26530,Davidson,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085029",0,0.465013,2454.28791226092
+26531,Davidson,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085029",3.272754,12.200928,47132.4800164338
+26532,Davidson,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085029",17.471697,22.512943,26608.6440912023
+28683,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040030",0,0.02746,144.981163870028
+29179,Davie,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040030",17.788,19.234631,7637.63824108343
+29180,Davie,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040030",0,17.788,93907.6356321494
+29181,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040030",0.02746,0.146059,626.089565510602
+29182,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040030",0.29334,0.321512,148.714049961667
+29183,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040030",0.943262,1.872123,4899.16769802667
+29184,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040030",0.146059,0.29334,777.464495857908
+29185,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040030",0.321512,0.943262,3282.08457611191
+29186,Davie,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040030",1.872123,19.226252,91600.8066670954
+29794,Duplin,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040031",27.98,28.001653,114.314138292881
+29878,Duplin,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040031",0,27.98,147711.980976866
+29879,Duplin,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040031",0,28.01586,147907.534021644
+30438,Durham,Interstate,"540",Normal Route,Inventory,Eastbound,55,"10000540032",0.299093,0.614092,1663.7421817874
+30571,Durham,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040032",0,12.779249,67439.8026903121
+30572,Durham,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040032",0,1.862215,9820.88088567835
+30573,Durham,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040032",3.807238,9.842612,31833.8658562599
+30574,Durham,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040032",10.45144,12.794182,12359.9788220511
+30575,Durham,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040032",1.862215,3.807238,10259.8143158699
+30576,Durham,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040032",9.842612,10.45144,3209.95222662886
+30577,Durham,Interstate,"540",Normal Route,Inventory,Eastbound,35,"10000540032",0,0.299093,1577.71362471658
+30578,Durham,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600540032",0.385134,0.659305,1447.30249541488
+30579,Durham,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600540032",0,0.385134,2032.94112822238
+30580,Durham,Interstate,"85",Normal Route,Inventory,Northbound,60,"10000085032",1.184,9.174,42183.9496811937
+30581,Durham,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085032",0,1.184,6248.47412896082
+30582,Durham,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085032",9.174,13.707131,23922.7011073099
+30583,Durham,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085032",5.685867,13.689282,42219.9366708219
+30584,Durham,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085032",0,5.685867,30008.8853198779
+30585,Durham,Interstate,"885",Normal Route,Inventory,Northbound,35,"10000885032",8.578,8.859555,1483.93564968589
+30586,Durham,Interstate,"885",Normal Route,Inventory,Northbound,65,"10000885032",0,8.578,45249.2209008269
+30587,Durham,Interstate,"885",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400885032",0,3.59921,18985.561636038
+30588,Durham,Interstate,"885",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400885032",3.881557,5.508946,8590.63062353678
+30589,Durham,Interstate,"885",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400885032",3.59921,3.881557,1486.92343705476
+30590,Durham,Interstate,"885",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400885032",5.508946,8.698776,16824.5948026589
+32518,Forsyth,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600074034",0,0.000188,0.991989476202243
+32566,Forsyth,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600074034",6.877573,7.126367,1313.34996697899
+32567,Forsyth,Interstate,"74",Normal Route,Inventory,Eastbound,35,"10000074034",9.198852,9.199042,1.00246525514653
+32571,Forsyth,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040034",23.292165,23.296309,21.8777704294499
+32572,Forsyth,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040034",23.249,23.249037,0.195137971128123
+32659,Forsyth,Interstate,"285",Normal Route,Inventory,Northbound,55,"10000285034",2.69,4.688418,10544.1774203692
+32660,Forsyth,Interstate,"285",Normal Route,Inventory,Northbound,65,"10000285034",0,2.69,14189.2956774576
+32661,Forsyth,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400285034",0,3.468713,18294.7058967157
+32662,Forsyth,Interstate,"285",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400285034",3.468713,4.704959,6521.75624626223
+32663,Forsyth,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040034",0,23.249,122726.711952433
+32664,Forsyth,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040034",1.308699,19.137143,94098.4076900444
+32665,Forsyth,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040034",19.663923,23.292165,19154.5035081797
+32666,Forsyth,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040034",0,1.308699,6906.19377706643
+32667,Forsyth,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040034",19.137143,19.663923,2780.47539127981
+32668,Forsyth,Interstate,"74",Normal Route,Inventory,Eastbound,35,"10000074034",0,2.079659,10973.7578897155
+32669,Forsyth,Interstate,"74",Normal Route,Inventory,Eastbound,35,"10000074034",2.329654,4.068038,9176.296903757
+32670,Forsyth,Interstate,"74",Normal Route,Inventory,Eastbound,55,"10000074034",2.079659,2.329654,1320.0264268301
+32671,Forsyth,Interstate,"74",Normal Route,Inventory,Eastbound,55,"10000074034",4.068038,9.198852,27082.8966286084
+32672,Forsyth,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600074034",5.102932,6.877573,9365.86368666739
+32673,Forsyth,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600074034",7.126367,9.513708,12602.4225188404
+32674,Forsyth,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600074034",0.000188,5.102932,26935.8486523185
+35859,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085036",0,0.067498,355.85921594886
+35884,Gaston,Interstate,"85",Normal Route,Inventory,Northbound,55,"10000085036",19.41,19.424981,79.055295784758
+35893,Gaston,Interstate,"85",Normal Route,Inventory,Northbound,60,"10000085036",8.382,19.41,58179.5860398744
+35894,Gaston,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085036",0,8.382,44234.2414446257
+35895,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085036",0.067498,2.79322,14381.740361455
+35896,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085036",3.306545,4.088731,4126.94067310975
+35897,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085036",4.257007,13.550642,49054.2603074246
+35898,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085036",18.041492,19.430293,7324.20547414746
+35899,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085036",2.79322,3.306545,2708.11972109555
+35900,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085036",4.088731,4.257007,889.076954554329
+35901,Gaston,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085036",13.550642,18.041492,23695.0982697383
+38372,Granville,Interstate,"85",Normal Route,Inventory,Northbound,55,"10000085039",23.59,23.590313,1.65319531884167
+38533,Granville,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085039",0,23.59,124538.627422146
+38534,Granville,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085039",3.907734,4.257632,1846.9217896336
+38535,Granville,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085039",15.762395,20.652407,25819.138803195
+38536,Granville,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085039",0,3.907734,20630.398025759
+38537,Granville,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085039",4.257632,15.762395,60726.6670425943
+38538,Granville,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085039",20.652407,23.627016,15710.7135036198
+39391,Greene,Interstate,"587",Normal Route,Inventory,Eastbound,70,"10000587040",0,4.178728,22063.5670799113
+39392,Greene,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600587040",0,4.157777,21952.9520834866
+39611,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",18.859084,18.897901,204.775401662734
+39612,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",18.842289,18.859084,88.6009095755186
+39613,Guilford,Interstate,"73",Normal Route,Inventory,Northbound,55,"10000073041",31.374,31.374443,2.3362619999923
+39614,Guilford,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040041",29.63,29.631684,8.89154489497703
+39676,Guilford,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040041",12.62,16.186132,18827.5109598513
+39677,Guilford,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040041",16.268027,17.177,4798.6561547087
+39678,Guilford,Interstate,"40",Normal Route,Inventory,Eastbound,60,"10000040041",6.54,12.62,32096.3704016689
+39679,Guilford,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040041",0,6.54,34518.3741387151
+39680,Guilford,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040041",17.177,29.63,65731.4738194735
+39681,Guilford,Interstate,"40",Normal Route,Inventory,Northbound,55,"10000040041",16.186132,16.268027,431.523785489645
+39682,Guilford,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040041",6.523948,28.022534,113491.292500975
+39683,Guilford,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040041",0,6.523948,34445.0519113476
+39684,Guilford,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040041",28.022534,29.585787,8252.70357230719
+39685,Guilford,Interstate,"73",Normal Route,Inventory,Northbound,65,"10000073041",0,6.438,33984.9146543487
+39686,Guilford,Interstate,"73",Normal Route,Inventory,Northbound,70,"10000073041",6.438,31.374,131517.921987151
+39687,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",0.843572,1.054626,1113.29127006972
+39688,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",1.891374,6.640992,25077.1899218274
+39689,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",9.919244,11.313107,7353.36921045051
+39690,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",14.517239,17.600185,16262.4687452223
+39691,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",18.897901,20.573226,8840.44087731521
+39692,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073041",21.937454,23.045435,5849.36327440314
+39693,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",0,0.843572,4453.3487298854
+39694,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",1.054626,1.891374,4413.92037696559
+39695,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",6.640992,9.919244,17276.6955184235
+39696,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",11.313107,14.517239,16839.34099662
+39697,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",17.600185,18.842289,6556.93186330523
+39698,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",20.573226,21.937454,7198.3918018061
+39699,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",23.045435,24.855,9559.33199243788
+39700,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073041",25,31.43314,33953.3916240497
+39701,Guilford,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,70,"10400073041",24.855,25,769.653464625078
+39702,Guilford,Interstate,"74",Normal Route,Inventory,Eastbound,55,"10000074041",11.829,11.841426,65.623867909245
+39703,Guilford,Interstate,"74",Normal Route,Inventory,Eastbound,65,"10000074041",0,11.829,62364.1271121717
+39706,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085041",7.598844,7.599,0.821901834488767
+39707,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600840041",8.111436,8.342138,1216.70349220193
+39708,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600840041",8.500975,8.531311,159.990061719645
+39710,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600840041",8.342138,8.500975,837.693306453065
+39711,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,65,"10400085041",14.203,14.209,32.046304680012
+39713,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085041",19.458778,19.459,1.16798039698618
+39715,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085041",28.248,28.248247,1.30351223751218
+39716,Guilford,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600074041",3.41864,11.868399,44572.8413136286
+39717,Guilford,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600074041",0,3.41864,18014.0004741079
+39718,Guilford,Interstate,"785",Normal Route,Inventory,Northbound,55,"10000785041",7.601,7.652172,266.263922656638
+39719,Guilford,Interstate,"785",Normal Route,Inventory,Northbound,65,"10000785041",0,7.601,39753.1120567373
+39720,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400785041",0.445783,0.573084,672.059930643843
+39721,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400785041",2.762707,3.02181,1367.39568172214
+39722,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400785041",3.698842,7.425686,19669.969335075
+39723,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400785041",0.049,0.445783,2093.2680489534
+39724,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400785041",0.573084,2.762707,11552.7029068534
+39725,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400785041",3.02181,3.698842,3572.64084964605
+39726,Guilford,Interstate,"785",Normal Route,Non-Inventory (Southbound),Southbound,65,"10400785041",0,0.049,258.163350531951
+39727,Guilford,Interstate,"840",Normal Route,Inventory,Eastbound,65,"10000840041",6.043,14.266503,43360.6658278684
+39728,Guilford,Interstate,"840",Normal Route,Inventory,Eastbound,70,"10000840041",3.631367,6.043,12714.6443271344
+39729,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600840041",10.050178,10.994158,4972.73038890187
+39730,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600840041",11.375846,17.628207,32967.9906584264
+39731,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600840041",21.320015,22.100731,4118.5363474995
+39732,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600840041",7.586945,8.111436,2765.71945115822
+39733,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600840041",8.531311,10.050178,8010.09275065636
+39734,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600840041",10.994158,11.375846,2013.47020027353
+39735,Guilford,Interstate,"840",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600840041",17.628207,18.262626,3347.02678767988
+39736,Guilford,Interstate,"85",Normal Route,Inventory,Northbound,55,"10000085041",9.712614,9.713,2.00379504615342
+39737,Guilford,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085041",19.088,21.010663,10150.2686331674
+39738,Guilford,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085041",0,9.567614,50450.1401127913
+39739,Guilford,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085041",9.713,19.088,49475.403047159
+39740,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,70,"10400085041",7.599,14.203,34864.8631327724
+39741,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,70,"10400085041",14.209,18.488778,22585.4507578651
+39742,Guilford,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,70,"10400085041",19.459,28.248,46391.1385053623
+43415,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095042",2.924592,2.925064,2.49099555507913
+43792,Halifax,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095042",0,22.998564,121425.292548616
+43793,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095042",0.037768,0.82958,4176.60823070266
+43794,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095042",0.974817,1.090529,606.400251185348
+43795,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095042",1.526446,2.65262,5943.37090924241
+43796,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095042",2.711895,2.775829,337.411616512989
+43797,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095042",2.97637,3.239464,1389.96028507797
+43798,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",0,0.037768,198.789247329567
+43799,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",0.82958,0.974817,760.281550251155
+43800,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",1.090529,1.526446,2302.32688613635
+43801,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",2.65262,2.711895,312.822697501637
+43802,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",2.775829,2.924592,785.094752587406
+43803,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",2.925064,2.97637,271.029001420176
+43804,Halifax,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095042",3.239464,22.981988,104232.845525392
+44653,Harnett,Interstate,"95",Normal Route,Inventory,Northbound,65,"10000095043",0,8.868933,46831.5979514977
+44654,Harnett,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095043",4.537712,5.65483,5898.30269432757
+44655,Harnett,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095043",0,4.537712,23962.9482579993
+44656,Harnett,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095043",5.65483,8.871955,16987.905102277
+46407,Haywood,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040044",0,19.86,104797.680937737
+46408,Haywood,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040044",33.781,35.401,8544.21509985
+46409,Haywood,Interstate,"40",Normal Route,Inventory,Eastbound,60,"10000040044",19.86,33.781,73440.8808972487
+46410,Haywood,Interstate,"40",Normal Route,Inventory,Eastbound,60,"10000040044",35.401,36.712,6916.57978542562
+46411,Haywood,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040044",5.286454,5.587753,1591.66652648242
+46412,Haywood,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040044",2.923,5.286454,12477.4791702583
+46413,Haywood,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040044",5.587753,36.623001,163748.31784297
+46424,Haywood,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,60,"10600040044",0,2.923,15422.5914257892
+47168,Henderson,Interstate,"26",Normal Route,Inventory,Eastbound,55,"10000026045",0,0.01,45.5077068995944
+47433,Henderson,Interstate,"26",Normal Route,Inventory,Eastbound,55,"10000026045",14.244,16.264,10648.8290648234
+47434,Henderson,Interstate,"26",Normal Route,Inventory,Eastbound,60,"10000026045",0.01,0.33,1713.45625773097
+47435,Henderson,Interstate,"26",Normal Route,Inventory,Eastbound,60,"10000026045",0.923,3.651,14399.1013252167
+47436,Henderson,Interstate,"26",Normal Route,Inventory,Eastbound,65,"10000026045",3.651,14.244,55929.9245107892
+47437,Henderson,Interstate,"26",Normal Route,Inventory,Eastbound,65,"10000026045",16.264,17.459971,6307.66672219548
+47438,Henderson,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600026045",8.197302,8.697858,2644.95102941942
+47439,Henderson,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026045",0,8.197302,43258.1565604562
+47440,Henderson,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026045",8.697858,16.5612,41505.1772704253
+47441,Henderson,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026045",17.1092,17.4642,1866.64479492731
+50201,Iredell,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040049",22.864,22.864086,0.448831678881961
+50500,Iredell,Interstate,"40",Normal Route,Inventory,Eastbound,60,"10000040049",9.859,14.6,25029.6124179445
+50501,Iredell,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040049",0,9.859,52051.0343084178
+50502,Iredell,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040049",14.6,22.864,43608.0465146848
+50503,Iredell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040049",8.277331,14.466034,32661.1045714894
+50504,Iredell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040049",0,8.277331,43694.0735432505
+50505,Iredell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040049",14.466034,22.873967,44352.9098947107
+50517,Iredell,Interstate,"77",Normal Route,Inventory,Northbound,55,"10000077049",38.494,38.495039,5.48732476258805
+50518,Iredell,Interstate,"77",Normal Route,Inventory,Northbound,35,"10000077049",18.164,21.692,18608.9670011726
+50519,Iredell,Interstate,"77",Normal Route,Inventory,Northbound,65,"10000077049",0,18.164,95900.8276493491
+50520,Iredell,Interstate,"77",Normal Route,Inventory,Northbound,70,"10000077049",21.692,38.494,88679.995793033
+50521,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077049",16.689243,20.293917,19016.6933969446
+50522,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077049",31.81992,33.75506,10215.9890809339
+50523,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077049",30.88638,31.386167,2637.85930425287
+50524,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077049",35.027052,35.617501,3114.69737608127
+50525,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077049",34.675599,35.021562,1824.62317778211
+50526,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077049",36.130808,37.65372,8042.77128934534
+50527,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",0,16.689243,88098.1453252319
+50528,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",20.293917,30.88638,55936.161569094
+50529,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",31.386167,31.81992,2289.35297009992
+50530,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",37.65372,38.437767,4140.67409444542
+50531,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",35.617501,36.130808,2709.72508672236
+50532,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",33.75506,34.675599,4855.60618583018
+50533,Iredell,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077049",35.021562,35.027052,28.954107631222
+54200,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",20.49773,20.572466,394.545971422724
+54201,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",27.941505,28.225655,1500.26185393476
+54202,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",28.349471,28.493968,762.918510144903
+54203,Johnston,Interstate,"95",Normal Route,Inventory,Northbound,55,"10000095051",30.341,30.341383,2.02433024088462
+54204,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",29.231293,30.366326,5991.16163310751
+54205,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",28.225655,28.349471,653.726461023071
+54224,Johnston,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040051",0,29.473581,155599.61956726
+54225,Johnston,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040051",0,29.491851,155649.554491049
+54226,Johnston,Interstate,"95",Normal Route,Inventory,Northbound,65,"10000095051",0,29.967,158227.085133056
+54227,Johnston,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095051",29.967,30.341,1976.49255271964
+54228,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",0.191691,0.712262,2749.53320449277
+54229,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",3.438037,3.704046,1405.828342809
+54230,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",10.695955,11.633897,4983.67675126207
+54231,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",13.227397,15.458036,11816.8324909737
+54232,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",18.361491,18.621078,1361.04274536855
+54233,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095051",28.785692,29.231293,2364.58122733816
+54234,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",0,0.191691,1010.27748186865
+54235,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",0.712262,3.438037,14387.044355543
+54236,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",3.704046,10.695955,36892.0710829752
+54237,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",11.633897,13.227397,8402.46441953035
+54238,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",15.458036,18.361491,15328.8666646168
+54239,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",18.621078,20.49773,9874.12446469348
+54240,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",20.572466,27.941505,38874.2763428426
+54241,Johnston,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095051",28.493968,28.785692,1544.87954051758
+58333,Lenoir,Interstate,"42",Normal Route,Inventory,Eastbound,55,"10000042054",1.001,1.009,42.2247454273554
+58334,Lenoir,Interstate,"42",Normal Route,Inventory,Eastbound,70,"10000042054",0,1.001,5283.22543013497
+58335,Lenoir,Interstate,"42",Normal Route,Inventory,Eastbound,70,"10000042054",1.009,2.857855,9759.60159458614
+58336,Lenoir,Interstate,"42",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600042054",0,2.851642,15054.5909133883
+61150,Madison,Interstate,"26",Normal Route,Inventory,Eastbound,55,"10000026057",12.606,12.60617,0.968745329060223
+61371,Madison,Interstate,"26",Normal Route,Inventory,Eastbound,65,"10000026057",0,12.606,66455.0323652045
+61372,Madison,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026057",0,2.66,13953.0934172893
+61373,Madison,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026057",12.622,12.622553,2.92166118945048
+61374,Madison,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,60,"10600026057",2.66,12.622,52476.8208525949
+62438,McDowell,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040059",0,5.162,27213.9100265613
+62439,McDowell,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040059",5.162,26.151289,110775.672416771
+62440,McDowell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040059",6.68021,6.858565,940.798487543854
+62441,McDowell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040059",19.559602,20.70059,6019.92207403295
+62442,McDowell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040059",0,6.68021,35240.2710523804
+62443,McDowell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040059",6.858565,19.559602,67037.8256707525
+62444,McDowell,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040059",20.70059,26.149008,28731.2194276632
+62929,Mecklenburg,Interstate,"277",Normal Route,Inventory,Northbound,35,"10000277060",4.451,4.456919,31.3145302448689
+63197,Mecklenburg,Interstate,"277",Normal Route,Inventory,Northbound,50,"10000277060",0,4.451,23539.3082818276
+63198,Mecklenburg,Interstate,"277",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400277060",0,4.314,22797.8485410263
+63199,Mecklenburg,Interstate,"485",Normal Route,Inventory (Clockwise),Clockwise,70,"10800485060",0,65.614674,346177.145658184
+63200,Mecklenburg,Interstate,"77",Normal Route,Inventory,Northbound,55,"10000077060",30.279,30.279128,0.675435835401114
+63201,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",55.551105,55.896492,1823.28890538223
+63202,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",1.094129,4.662449,18849.0834362182
+63203,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",4.920918,5.195586,1450.02828316786
+63204,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",7.669504,9.451642,9403.57817650812
+63205,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",7.358389,7.377094,98.7223439733131
+63206,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",12.680609,15.975197,17379.2737110619
+63207,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",16.519158,17.992777,7775.24293012258
+63208,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",24.423968,47.488007,121635.96603868
+63209,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",53.378665,54.96908,8396.80068866641
+63210,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",60.966433,62.429731,7725.8533290758
+63211,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",62.809414,64.268379,7702.45741458164
+63212,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,35,"10900485060",50.72873,53.012537,12053.3495952927
+63213,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",0,1.094129,5744.04529902174
+63214,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",4.662449,4.920918,1364.13368016444
+63215,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",5.195586,7.358389,11414.1885638258
+63216,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",7.377094,7.669504,1542.84759296694
+63217,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",9.451642,12.680609,17026.8358214089
+63218,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",15.975197,16.519158,2870.92915003105
+63219,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",17.992777,24.423968,33903.836451189
+63220,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",54.96908,55.551105,3069.84611733795
+63221,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",47.488007,50.72873,17113.676350119
+63222,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",64.268379,65.725221,7691.92178114988
+63223,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",55.896492,60.966433,26758.089574751
+63224,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",62.429731,62.809414,2004.63521999095
+63225,Mecklenburg,Interstate,"485",Normal Route,Non-Inventory (Counterclockwise),Counterclockwise,55,"10900485060",53.012537,53.378665,1931.85765537733
+63226,Mecklenburg,Interstate,"77",Normal Route,Inventory,Northbound,55,"10000077060",0,13.267,70048.2294065988
+63227,Mecklenburg,Interstate,"77",Normal Route,Inventory,Northbound,65,"10000077060",13.267,30.279,89797.9795962499
+63228,Mecklenburg,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077060",1.125636,3.74988,13855.5178733483
+63229,Mecklenburg,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077060",4.468325,10.34015,31001.8094016375
+63230,Mecklenburg,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077060",11.728199,30.221821,97667.0123904461
+63231,Mecklenburg,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077060",0,1.125636,5934.58928253598
+63232,Mecklenburg,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077060",3.74988,4.468325,3791.5220807608
+63233,Mecklenburg,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077060",10.34015,11.728199,7323.36059966474
+63234,Mecklenburg,Interstate,"85",Normal Route,Inventory,Northbound,60,"10000085060",0,14.917,78754.5545793356
+63235,Mecklenburg,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085060",14.917,21.154726,32906.1060899946
+63236,Mecklenburg,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085060",1.711655,17.926707,85562.4023920406
+63237,Mecklenburg,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085060",0,1.711655,9039.37734512394
+63238,Mecklenburg,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085060",17.926707,21.160256,17010.4027943626
+65428,Montgomery,Interstate,"73",Normal Route,Inventory,Northbound,70,"10000073062",0,24.489081,129262.393256407
+65429,Montgomery,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073062",15.295173,15.557507,1383.33856231978
+65430,Montgomery,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073062",0,15.295173,80754.695108911
+65431,Montgomery,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073062",15.557507,24.484102,47106.0261241529
+67108,Nash,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095064",0,26.225896,138476.030696273
+67109,Nash,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095064",8.565189,15.258647,35335.0364680463
+67110,Nash,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095064",0,8.565189,45301.5934976903
+67111,Nash,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095064",15.258647,26.255595,58060.5378108724
+68272,New Hanover,Interstate,"140",Normal Route,Inventory,Eastbound,70,"10000140065",0,9.139971,48249.9464784608
+68273,New Hanover,Interstate,"140",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600140065",0,9.152786,48322.7134459746
+68274,New Hanover,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040065",0,6.696658,35329.6273698148
+68275,New Hanover,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040065",0,6.329741,33422.3595606318
+69567,Northampton,Interstate,"95",Normal Route,Inventory,Northbound,55,"10000095066",7.49,7.500733,56.6882460004214
+69925,Northampton,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095066",0,7.49,39548.1165576604
+69926,Northampton,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095066",0,7.489755,39542.6485641062
+71747,Orange,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040068",0,0.00181,9.53826719985386
+72215,Orange,Interstate,"85",Normal Route,Inventory,Northbound,55,"10000085068",7.406214,7.415,46.296807754684
+72216,Orange,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040068",19.100429,19.22709,668.346582134917
+72217,Orange,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040068",19.22709,19.257004,157.845586662679
+72483,Orange,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040068",0,19.157129,101094.619162649
+72484,Orange,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040068",0.00181,19.100429,100748.620603187
+72485,Orange,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085068",7.415,16.075913,45628.2786624171
+72486,Orange,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085068",0,0.002619,13.8330799124773
+72487,Orange,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085068",0.002619,8.84807,46665.7277604652
+74725,Pender,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040071",0,25.683247,135605.420185884
+74726,Pender,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040071",0,25.679961,135584.618814977
+76401,Pitt,Interstate,"587",Normal Route,Inventory,Eastbound,60,"10000587074",12.744,13.243859,2639.25176293933
+76402,Pitt,Interstate,"587",Normal Route,Inventory,Eastbound,70,"10000587074",0,12.744,67284.3248528479
+76403,Pitt,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600587074",6.786439,7.120855,1767.00304490205
+76404,Pitt,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600587074",0,6.786439,35826.1643213934
+76405,Pitt,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600587074",7.120855,13.242521,32322.5774953984
+77597,Polk,Interstate,"26",Normal Route,Inventory,Eastbound,55,"10000026075",13.121,13.121157,0.804219053621586
+77767,Polk,Interstate,"26",Normal Route,Inventory,Eastbound,65,"10000026075",0,13.121,69207.6759168832
+77768,Polk,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600026075",3.813881,4.832008,5373.19294384591
+77769,Polk,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026075",0,3.813881,20122.5544927747
+77770,Polk,Interstate,"26",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600026075",4.832008,13.140329,43826.7887496167
+77963,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073076",11.633894,11.687042,280.527103236883
+78147,Randolph,Interstate,"73",Normal Route,Inventory,Northbound,65,"10000073076",4.73,28.74329,126796.84300483
+78148,Randolph,Interstate,"73",Normal Route,Inventory,Northbound,70,"10000073076",0,4.73,24939.9165660876
+78149,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073076",5.931514,6.338395,2122.6595317923
+78150,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073076",13.854574,14.645316,4117.63358961043
+78151,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073076",15.780518,17.301999,7997.13500191639
+78152,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073076",15.247982,15.431303,967.735478956221
+78153,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073076",0,5.931514,31316.507279851
+78154,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073076",6.338395,11.633894,27985.4285679833
+78155,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073076",11.687042,13.854574,11395.6687958781
+78156,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073076",14.645316,15.247982,3181.66913790227
+78157,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073076",15.431303,15.780518,1837.17658300082
+78158,Randolph,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073076",17.301999,28.763358,60555.5763329968
+78159,Randolph,Interstate,"74",Normal Route,Inventory,Eastbound,65,"10000074076",0,10.750202,56645.6959928944
+78160,Randolph,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600074076",19.609998,30.587073,57876.0938499641
+78161,Randolph,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085076",0,7.324233,38676.1246702911
+78167,Randolph,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085076",7.279047,7.279183,0.718303782777176
+78181,Randolph,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085076",0.154627,7.279047,37613.7278862697
+78182,Randolph,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085076",0,0.154627,814.40400932477
+80373,Richmond,Interstate,"73",Normal Route,Inventory,Northbound,55,"10000073077",0,0.002,10.5646264445535
+80404,Richmond,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400073077",0.460462,0.525697,344.057858793804
+80412,Richmond,Interstate,"73",Normal Route,Inventory,Northbound,55,"10000073077",13.001,13.001569,3.00384782510965
+80437,Richmond,Interstate,"73",Normal Route,Inventory,Northbound,65,"10000073077",0.002,2.915,15374.4075641304
+80438,Richmond,Interstate,"73",Normal Route,Inventory,Northbound,70,"10000073077",2.915,13.001,53211.8791611966
+80439,Richmond,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073077",0,0.460462,2421.21399954229
+80440,Richmond,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073077",0.525697,12.997094,65804.527158939
+81256,Robeson,Interstate,"74",Normal Route,Inventory,Eastbound,35,"10000074078",18.86279,19.205959,1811.88041007994
+81257,Robeson,Interstate,"74",Normal Route,Inventory,Eastbound,55,"10000074078",0,18.86279,99593.7243283884
+81258,Robeson,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600074078",0,0.457564,2416.86960127252
+81259,Robeson,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600074078",0.457564,19.158486,98717.5505056468
+81260,Robeson,Interstate,"95",Normal Route,Inventory,Northbound,55,"10000095078",38.372,38.659731,1520.68725471614
+81261,Robeson,Interstate,"95",Normal Route,Inventory,Northbound,65,"10000095078",11.971,38.372,139376.211609721
+81269,Robeson,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095078",0,11.971,63198.7152117252
+81270,Robeson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095078",7.098274,7.354868,1355.01755850539
+81271,Robeson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095078",16.286824,25.261418,47298.4200221162
+81272,Robeson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095078",0,7.098274,37485.3668082743
+81273,Robeson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095078",7.354868,16.286824,47156.2273137221
+81274,Robeson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095078",25.261418,38.674914,70814.8590425462
+82650,Rockingham,Interstate,"73",Normal Route,Inventory,Northbound,65,"10000073079",0,2.366841,12489.6358725593
+82651,Rockingham,Interstate,"73",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400073079",0,2.365006,12482.3421824133
+84354,Rowan,Interstate,"85",Normal Route,Inventory,Northbound,70,"10000085080",0,19.379033,102282.714619675
+84355,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085080",0.297055,0.59624,1576.37094172554
+84356,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085080",3.199373,3.773297,3023.41667138741
+84357,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085080",5.327249,8.115762,14710.2263064595
+84358,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085080",13.805474,14.292624,2574.00290395536
+84359,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085080",0,0.297055,1565.14833839331
+84360,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085080",0.59624,3.199373,13731.5703224042
+84361,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085080",3.773297,5.327249,8195.0362548981
+84362,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085080",8.115762,13.805474,30039.290692789
+84363,Rowan,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085080",14.292624,19.399404,26951.7702464315
+87091,Sampson,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040082",20.18,20.180215,1.13537103455743
+87232,Sampson,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040082",0,20.18,106565.258907097
+87233,Sampson,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040082",0,20.153485,106392.968889726
+90324,Surry,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077086",20.753823,20.968101,1131.44027286571
+90325,Surry,Interstate,"77",Normal Route,Inventory,Northbound,55,"10000077086",22.946,22.946082,0.433650035489449
+90551,Surry,Interstate,"74",Normal Route,Inventory,Eastbound,55,"10000074086",0,0.305,1612.23991043377
+90552,Surry,Interstate,"74",Normal Route,Inventory,Eastbound,65,"10000074086",11.36,12.862,7924.33305026931
+90553,Surry,Interstate,"74",Normal Route,Inventory,Eastbound,70,"10000074086",0.305,11.36,58267.7218893909
+90554,Surry,Interstate,"74",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600074086",0,12.604,66518.5589290809
+90555,Surry,Interstate,"77",Normal Route,Inventory,Northbound,70,"10000077086",0,22.946,121115.723673801
+90556,Surry,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077086",21.202606,22.094441,4705.69925670119
+90557,Surry,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077086",0,20.753823,109544.205211147
+90558,Surry,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077086",20.968101,21.202606,1238.24367211808
+90559,Surry,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077086",22.094441,22.883257,4162.18795871618
+96276,Vance,Interstate,"85",Normal Route,Inventory,Northbound,55,"10000085091",14.615,14.615097,0.511889941170951
+96413,Vance,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085091",0,14.615,77144.9320420589
+96414,Vance,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085091",2.185146,2.53354,1839.43425822968
+96415,Vance,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400085091",7.497585,11.418588,20700.1227499121
+96416,Vance,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085091",0,2.185146,11530.2003050801
+96417,Vance,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085091",2.53354,7.497585,26201.874046059
+96418,Vance,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085091",11.418588,14.616239,16875.5521434574
+97132,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Westbound,35,"10400087092",4.404622,4.424026,102.320245051583
+97133,Wake,Interstate,"87",Normal Route,Inventory,Northbound,55,"10000087092",13.089,13.089513,2.70803726159298
+97134,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600540092",24.359417,24.636703,1463.86431292839
+97135,Wake,Interstate,"40",Normal Route,Inventory,Eastbound,55,"10000040092",27.66,27.664638,24.4728217863981
+97136,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040092",27.705781,27.706995,6.40414841444013
+97140,Wake,Interstate,"40",Normal Route,Inventory,Eastbound,65,"10000040092",0,23.488,123992.997104827
+97141,Wake,Interstate,"40",Normal Route,Inventory,Eastbound,70,"10000040092",23.488,27.66,22022.3983572477
+97142,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040092",3.670889,5.206865,8109.57927351775
+97143,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040092",9.338209,23.146318,72919.2074095141
+97144,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600040092",26.298492,26.342657,233.230350010094
+97145,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040092",0,3.670889,19384.4022679402
+97146,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040092",5.206865,9.338209,21782.9434794663
+97147,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040092",23.146318,26.298492,16637.7347452669
+97148,Wake,Interstate,"40",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600040092",26.342657,27.705781,7191.68721336264
+97149,Wake,Interstate,"440",Normal Route,Inventory,Eastbound,35,"10000440092",0,3.813,20134.395297526
+97150,Wake,Interstate,"440",Normal Route,Inventory,Eastbound,60,"10000440092",3.813,14.137,54471.8224518639
+97151,Wake,Interstate,"440",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600440092",2.705,16.815,74452.3400110366
+97152,Wake,Interstate,"540",Normal Route,Inventory,Eastbound,70,"10000540092",0,25.229886,133093.315206545
+97153,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600540092",0,2.715041,14312.8295601694
+97154,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600540092",7.05053,8.173653,5917.39954532713
+97155,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600540092",10.014281,11.545026,8069.92430227754
+97156,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600540092",19.047576,23.928427,25744.5244465942
+97157,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600540092",24.108654,24.359417,1323.84171582562
+97158,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600540092",2.715041,7.05053,22868.2719675391
+97159,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600540092",8.173653,10.014281,9709.3022823886
+97160,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600540092",11.545026,19.047576,39603.1959983949
+97161,Wake,Interstate,"540",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600540092",23.928427,24.108654,941.753305382824
+97162,Wake,Interstate,"87",Normal Route,Inventory,Northbound,60,"10000087092",0,2.705,14279.2361770243
+97163,Wake,Interstate,"87",Normal Route,Inventory,Northbound,70,"10000087092",2.705,13.089,54745.88818115
+97164,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400087092",10.745976,11.633373,4684.63554384599
+97165,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400087092",11.633373,13.395724,9303.82404287638
+97166,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Westbound,35,"10400087092",6.145456,6.601889,2408.44982521279
+97167,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Westbound,35,"10400087092",8.227721,10.745976,13267.1285694362
+97168,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Westbound,55,"10400087092",0,4.404622,23227.6842888891
+97169,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Westbound,55,"10400087092",4.424026,6.145456,9079.79608957768
+97170,Wake,Interstate,"87",Normal Route,Non-Inventory (Southbound),Westbound,55,"10400087092",6.601889,8.227721,8572.4566986816
+103905,Warren,Interstate,"85",Normal Route,Inventory,Northbound,65,"10000085093",0,10.474813,55306.3323989276
+103906,Warren,Interstate,"85",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400085093",0,10.452576,55178.6800712142
+105287,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400795096",10.289366,10.519524,1215.17859724596
+105288,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400795096",12.782762,12.870657,464.004763541425
+105289,Wayne,Interstate,"42",Normal Route,Inventory,Eastbound,55,"10000042096",18.696,18.696027,0.142778854232691
+105426,Wayne,Interstate,"42",Normal Route,Inventory,Eastbound,70,"10000042096",0,18.696,98701.8472252281
+105427,Wayne,Interstate,"42",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600042096",13.616011,14.122615,2681.74137143706
+105428,Wayne,Interstate,"42",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600042096",0,13.616011,71878.1376173856
+105429,Wayne,Interstate,"42",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600042096",14.122615,18.887092,25153.5518592705
+105430,Wayne,Interstate,"795",Normal Route,Inventory,Northbound,70,"10000795096",0,13.551001,71533.5263325845
+105431,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400795096",11.131963,11.839043,3730.83998168144
+105432,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400795096",11.077245,11.089806,66.2316891124215
+105433,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400795096",12.016673,12.099527,437.393089312662
+105434,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400795096",13.420814,13.53666,612.483947074379
+105435,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795096",0,10.289366,54316.4398059496
+105436,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795096",10.519524,11.077245,2943.95023557192
+105437,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795096",11.089806,11.131963,222.27293521781
+105438,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795096",11.839043,12.016673,937.715017325598
+105439,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795096",12.099527,12.782762,3606.85303681524
+105440,Wayne,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795096",12.870657,13.420814,2905.66455255119
+108396,Wilson,Interstate,"587",Normal Route,Inventory,Eastbound,55,"10000587098",19.655,19.655127,0.670527986637396
+108435,Wilson,Interstate,"587",Normal Route,Inventory,Eastbound,70,"10000587098",0,19.655,103754.828354049
+108436,Wilson,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600587098",11.536899,11.985413,2367.62510212569
+108437,Wilson,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,35,"10600587098",14.40304,14.443331,212.982210275164
+108438,Wilson,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600587098",0,11.536899,60907.1768299593
+108439,Wilson,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600587098",11.985413,14.40304,12744.5558140379
+108440,Wilson,Interstate,"587",Normal Route,Non-Inventory (Westbound),Westbound,55,"10600587098",14.443331,19.721437,27863.8354295232
+108441,Wilson,Interstate,"795",Normal Route,Inventory,Northbound,55,"10000795098",7.579,7.599999,110.967858685456
+108442,Wilson,Interstate,"795",Normal Route,Inventory,Northbound,70,"10000795098",0,7.579,40004.978951215
+108443,Wilson,Interstate,"795",Normal Route,Non-Inventory (Southbound),Eastbound,55,"10400795098",0,0.06,317.039372210895
+108444,Wilson,Interstate,"795",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400795098",4.424898,11.881957,39361.1250916774
+108445,Wilson,Interstate,"95",Normal Route,Inventory,Northbound,70,"10000095098",0,16.428669,86718.8809686219
+108446,Wilson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400095098",2.821981,3.672581,4500.47767013625
+108447,Wilson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095098",0,2.821981,14898.2392255025
+108448,Wilson,Interstate,"95",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400095098",3.672581,16.395938,67193.4208339345
+109222,Yadkin,Interstate,"77",Normal Route,Inventory,Northbound,70,"10000077099",0,13.754918,72606.8314413668
+109223,Yadkin,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,35,"10400077099",0.432783,0.892353,2422.60764453863
+109224,Yadkin,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077099",0,0.432783,2282.50107266716
+109225,Yadkin,Interstate,"77",Normal Route,Non-Inventory (Southbound),Southbound,55,"10400077099",0.892353,13.759775,67917.9793445125
